@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rigcompass"
+version = "1.0.0"
+description = "Find which local language models your hardware can actually run"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+keywords = ["llm", "local ai", "hardware", "quantization", "gguf"]
+dependencies = []
+
+[project.scripts]
+rigcompass = "rigcompass.cli:main"
+
+[tool.setuptools]
+packages = ["rigcompass"]
